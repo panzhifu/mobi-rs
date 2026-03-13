@@ -19,7 +19,7 @@ A crate to work with MOBI format ebooks.
 
 ```toml
 [dependencies]
-mobi = { git = "https://github.com/你的用户名/mobi-rs" }
+mobi = { git = "https://github.com/panzhifu/mobi-rs" }
 ```
 
 ### 使用 crates.io
